@@ -1,6 +1,6 @@
 # mkadie.github.io
 
-Personal page for **Michael Kadie** — I go by **T-Rex**. Served at <https://mkadie.github.io/>.
+Personal page for **Michael Kadie** — I go by **T-Rex**. Served at <https://mkadie.github.io/>.  I need to update this but <https://tssfaa.com> is the main website 
 
 This repo is just one file, `index.html`, plus this README. No build step, no framework, no JavaScript bundler — GitHub Pages serves the HTML directly.
 
